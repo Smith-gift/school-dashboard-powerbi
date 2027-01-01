@@ -7,7 +7,7 @@ An interactive Power BI report that brings a school's enrolment, fees, salaries,
 - [PDF version](school_project.pdf)
 - [Video walkthrough (MP4)](School_Dashboard_Walkthrough.mp4)
 - [Power BI Service report](https://app.powerbi.com/MobileRedirect.html?Context=share-report&reportPage=1e9e3f3ad062aa82cf2b&action=OpenReport&groupObjectId=cb82ae70-dbcb-476f-ae0e-5de4a8acd9f8&reportObjectId=eca18147-c96f-4679-bdf0-3156fd11a2f9&ctid=82cf5dfe-828d-45cf-8554-1a69aa472bd7&bookmarkGuid=2f1aa25b-1c58-46bd-8848-dee3ccbae523&pbi_source=mobile_ios) (requires a Power BI sign-in with access to the report)
-- Power BI file (.pbix): available upon request
+- Power BI file (.pbix): available upon request at [solomonamunde@gmail.com](mailto:solomonamunde@gmail.com)
 
 ## Key Insights
 
@@ -117,3 +117,5 @@ Open `school_project.pdf` for a static version, or watch the video walkthrough t
 ## Author
 
 Solomon Gift Amunde
+
+Email: [solomonamunde@gmail.com](mailto:solomonamunde@gmail.com)
